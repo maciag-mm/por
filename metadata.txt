@@ -1,0 +1,15 @@
+[general]
+name=Por
+description=A tool to compare two vector layers based on a unique key attribute.
+about=This plugin allows users to find common features, unique features, and differences between two vector layers by comparing values in a selected key field. Results can be exported as memory layers or GeoPackage files. Perfect for auditing spatial data and tracking changes.
+version=1.04
+qgisMinimumVersion=3.34
+author=Michał Maciąg
+email=maciag.michal@up.edu.com
+category=Vector
+tags=comparison,diff,layers,attributes,audit,vector
+icon=icon.svg
+experimental=False
+repository=https://github.com/maciag-mm/Por
+tracker=https://github.com/maciag-mm/Por/issues
+homepage=https://github.com/maciag-mm
